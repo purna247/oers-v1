@@ -1,0 +1,29 @@
+const ROLE = {
+  ADMIN: 'admin',
+  ADVISOR: 'advisor',
+  STUDENT: 'student',
+};
+
+const PAYMENT_STATUS = {
+  INITIATED: 'INITIATED',
+  CONFIRMED: 'CONFIRMED',
+  FAILED: 'FAILED',
+};
+
+const EVENT_TYPE = {
+  REGULAR: 'REGULAR',
+  ARREAR: 'ARREAR',
+};
+
+const STUDENT_STATUS = {
+  ACTIVE: 'ACTIVE',
+  DETAINED: 'DETAINED',
+  GRADUATED: 'GRADUATED',
+};
+
+const SESSION = {
+  MORNING: 'MORNING',
+  EVENING: 'EVENING',
+};
+
+module.exports = { ROLE, PAYMENT_STATUS, EVENT_TYPE, STUDENT_STATUS, SESSION };

@@ -1,0 +1,69 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+dist-ssr/
+**/dist-ssr/
+build/
+**/build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+**/.env.*.local
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+server.err.log
+server.out.log
+dev.err.log
+dev.out.log
+error.log
+
+# IDE / Editor folders
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backend specific
+backend/uploads/
+backend/coverage/
+backend/test/
+backend/__tests__/
+
+# Scratch/Test scripts
+backend/importSchema.js
+backend/seed_custom_students.js
+backend/test_event.js
+backend/test_seed.js
+test_*.js
+seed_*.js
+
+# Documentation and Tests (as previously ignored)
+docs/
+tests/
